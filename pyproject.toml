@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ashu-utils"
+version = "0.1.1"
+description = "My first Python utility package"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+
+authors = [{ name = "Ashutosh" }]
+
+keywords = ["python", "utilities", "calculator"]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/as-ga/ashu-utils"
+Repository = "https://github.com/as-ga/ashu-utils"
+Issues = "https://github.com/as-ga/ashu-utils/issues"
